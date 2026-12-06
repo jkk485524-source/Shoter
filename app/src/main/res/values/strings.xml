@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">StrikeZone</string>
+    <string name="lobby_subtitle">TACTICAL COMBAT PROTOTYPE • 90 FPS ENGINE</string>
+    <string name="mode_3d_title">3D Tactical Arena</string>
+    <string name="mode_3d_desc">TPP &amp; FPP camera, ADS zoom, raycast M416 AR, crouch/sprint/jump &amp; pooled tracers.</string>
+    <string name="mode_topdown_title">Top-Down Blitz</string>
+    <string name="mode_topdown_desc">High-speed overhead tactical wave survival with twin-stick touch controls.</string>
+    <string name="deploy_3d_button">DEPLOY 3D ARENA</string>
+    <string name="deploy_topdown_button">DEPLOY TOP-DOWN</string>
+    <string name="scenario_wave_survival">Wave Survival</string>
+    <string name="scenario_training_range">Target Range</string>
+    <string name="hud_reload">RELOAD</string>
+    <string name="hud_ads">ADS</string>
+    <string name="hud_crouch">CROUCH</string>
+    <string name="hud_jump">JUMP</string>
+    <string name="hud_fire">FIRE</string>
+    <string name="hud_fpp">FPP</string>
+    <string name="hud_tpp">TPP</string>
+    <string name="hud_pause">PAUSE</string>
+    <string name="hud_resume">RESUME COMBAT</string>
+    <string name="hud_restart">REDEPLOY</string>
+    <string name="hud_exit">RETURN TO LOBBY</string>
+    <string name="game_over_title">OPERATOR DOWN</string>
+    <string name="settings_title">TACTICAL SETTINGS</string>
+</resources>
